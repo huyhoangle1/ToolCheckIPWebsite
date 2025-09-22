@@ -1,0 +1,19 @@
+Base URL: https://hoctotvted.vn
+Timestamp: 2025-09-19T09:58:20.534257
+Total APIs found: 15
+
+   1. TRACE https://hoctotvted.vn/admin
+   2. TRACE https://hoctotvted.vn/admin/api
+   3. TRACE https://hoctotvted.vn/api
+   4. TRACE https://hoctotvted.vn/api/v1
+   5. TRACE https://hoctotvted.vn/api/v2
+   6. TRACE https://hoctotvted.vn/auth
+   7. TRACE https://hoctotvted.vn/config
+   8. TRACE https://hoctotvted.vn/data
+   9. TRACE https://hoctotvted.vn/download
+  10. TRACE https://hoctotvted.vn/file
+  11. TRACE https://hoctotvted.vn/login
+  12. TRACE https://hoctotvted.vn/logout
+  13. TRACE https://hoctotvted.vn/upload
+  14. TRACE https://hoctotvted.vn/user
+  15. TRACE https://hoctotvted.vn/users

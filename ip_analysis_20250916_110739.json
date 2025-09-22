@@ -1,0 +1,22 @@
+[
+  {
+    "domain": "https://hoctotvted.vn/",
+    "timestamp": "2025-09-16T11:07:39.789431",
+    "dns_resolution": [],
+    "http_request_ips": [],
+    "cdn_proxy_info": {
+      "is_cdn": false,
+      "cdn_provider": null,
+      "proxy_detected": false,
+      "headers": {}
+    },
+    "geographic_analysis": [],
+    "expected_comparison": {
+      "expected_ip": "1",
+      "found_ips": [],
+      "matches_expected": false,
+      "ip_differences": [],
+      "total_unique_ips": 0
+    }
+  }
+]

@@ -1,0 +1,119 @@
+Base URL: https://shopbopbop.vn
+Timestamp: 2025-09-19T10:36:42.956974
+Total APIs found: 115
+
+   1. DELETE https://shopbopbop.vn/admin
+   2. DELETE https://shopbopbop.vn/login
+   3. DELETE https://shopbopbop.vn/logout
+   4. GET https://shopbopbop.vn/admin
+   5. GET https://shopbopbop.vn/login
+   6. GET https://shopbopbop.vn/logout
+   7. OPTIONS https://shopbopbop.vn/admin
+   8. OPTIONS https://shopbopbop.vn/login
+   9. OPTIONS https://shopbopbop.vn/logout
+  10. PATCH https://shopbopbop.vn/admin
+  11. PATCH https://shopbopbop.vn/login
+  12. PATCH https://shopbopbop.vn/logout
+  13. POST https://shopbopbop.vn/admin
+  14. PUT https://shopbopbop.vn/admin
+  15. PUT https://shopbopbop.vn/login
+  16. PUT https://shopbopbop.vn/logout
+  17. TRACE https://shopbopbop.vn/admin
+  18. TRACE https://shopbopbop.vn/admin/api
+  19. TRACE https://shopbopbop.vn/api
+  20. TRACE https://shopbopbop.vn/api/v1
+  21. TRACE https://shopbopbop.vn/api/v2
+  22. TRACE https://shopbopbop.vn/auth
+  23. TRACE https://shopbopbop.vn/config
+  24. TRACE https://shopbopbop.vn/data
+  25. TRACE https://shopbopbop.vn/download
+  26. TRACE https://shopbopbop.vn/file
+  27. TRACE https://shopbopbop.vn/login
+  28. TRACE https://shopbopbop.vn/logout
+  29. TRACE https://shopbopbop.vn/upload
+  30. TRACE https://shopbopbop.vn/user
+  31. TRACE https://shopbopbop.vn/users
+  32. https://shopbopbop.vn/admin
+  33. https://shopbopbop.vn/admin?access=test
+  34. https://shopbopbop.vn/admin?action=test
+  35. https://shopbopbop.vn/admin?active=test
+  36. https://shopbopbop.vn/admin?admin=test
+  37. https://shopbopbop.vn/admin?api=test
+  38. https://shopbopbop.vn/admin?api_version=test
+  39. https://shopbopbop.vn/admin?auth=test
+  40. https://shopbopbop.vn/admin?body=test
+  41. https://shopbopbop.vn/admin?callback=test
+  42. https://shopbopbop.vn/admin?category=test
+  43. https://shopbopbop.vn/admin?client_version=test
+  44. https://shopbopbop.vn/admin?cmd=test
+  45. https://shopbopbop.vn/admin?command=test
+  46. https://shopbopbop.vn/admin?content=test
+  47. https://shopbopbop.vn/admin?count=test
+  48. https://shopbopbop.vn/admin?created=test
+  49. https://shopbopbop.vn/admin?csv=test
+  50. https://shopbopbop.vn/admin?data=test
+  51. https://shopbopbop.vn/admin?date=test
+  52. https://shopbopbop.vn/admin?debug=test
+  53. https://shopbopbop.vn/admin?dev=test
+  54. https://shopbopbop.vn/admin?disabled=test
+  55. https://shopbopbop.vn/admin?email=test
+  56. https://shopbopbop.vn/admin?enabled=test
+  57. https://shopbopbop.vn/admin?endpoint=test
+  58. https://shopbopbop.vn/admin?excel=test
+  59. https://shopbopbop.vn/admin?exec=test
+  60. https://shopbopbop.vn/admin?filter=test
+  61. https://shopbopbop.vn/admin?format=test
+  62. https://shopbopbop.vn/admin?html=test
+  63. https://shopbopbop.vn/admin?id=test
+  64. https://shopbopbop.vn/admin?json=test
+  65. https://shopbopbop.vn/admin?jsonp=test
+  66. https://shopbopbop.vn/admin?key=test
+  67. https://shopbopbop.vn/admin?label=test
+  68. https://shopbopbop.vn/admin?limit=test
+  69. https://shopbopbop.vn/admin?master=test
+  70. https://shopbopbop.vn/admin?method=test
+  71. https://shopbopbop.vn/admin?name=test
+  72. https://shopbopbop.vn/admin?offset=test
+  73. https://shopbopbop.vn/admin?order=test
+  74. https://shopbopbop.vn/admin?output=test
+  75. https://shopbopbop.vn/admin?owner=test
+  76. https://shopbopbop.vn/admin?page=test
+  77. https://shopbopbop.vn/admin?pass=test
+  78. https://shopbopbop.vn/admin?password=test
+  79. https://shopbopbop.vn/admin?payload=test
+  80. https://shopbopbop.vn/admin?pdf=test
+  81. https://shopbopbop.vn/admin?prod=test
+  82. https://shopbopbop.vn/admin?query=test
+  83. https://shopbopbop.vn/admin?response=test
+  84. https://shopbopbop.vn/admin?root=test
+  85. https://shopbopbop.vn/admin?search=test
+  86. https://shopbopbop.vn/admin?secret=test
+  87. https://shopbopbop.vn/admin?size=test
+  88. https://shopbopbop.vn/admin?sort=test
+  89. https://shopbopbop.vn/admin?staging=test
+  90. https://shopbopbop.vn/admin?state=test
+  91. https://shopbopbop.vn/admin?status=test
+  92. https://shopbopbop.vn/admin?super=test
+  93. https://shopbopbop.vn/admin?tag=test
+  94. https://shopbopbop.vn/admin?test=test
+  95. https://shopbopbop.vn/admin?text=test
+  96. https://shopbopbop.vn/admin?time=test
+  97. https://shopbopbop.vn/admin?timestamp=test
+  98. https://shopbopbop.vn/admin?token=test
+  99. https://shopbopbop.vn/admin?type=test
+ 100. https://shopbopbop.vn/admin?updated=test
+ 101. https://shopbopbop.vn/admin?url=test
+ 102. https://shopbopbop.vn/admin?user=test
+ 103. https://shopbopbop.vn/admin?username=test
+ 104. https://shopbopbop.vn/admin?v=test
+ 105. https://shopbopbop.vn/admin?value=test
+ 106. https://shopbopbop.vn/admin?version=test
+ 107. https://shopbopbop.vn/admin?xml=test
+ 108. https://shopbopbop.vn/home
+ 109. https://shopbopbop.vn/images
+ 110. https://shopbopbop.vn/login
+ 111. https://shopbopbop.vn/logout
+ 112. https://shopbopbop.vn/register
+ 113. https://shopbopbop.vn/staff
+ 114. https://shopbopbop.vn/static
+ 115. https://shopbopbop.vn/storage
